@@ -2,6 +2,14 @@
 
 Phoenix backend for the EarFlips personality authoring MVP.
 
+## Watch the Demo Video
+
+> [Watch the EarFlips super admin demo video](https://www.dropbox.com/scl/fi/we0g75acvrd5mdf4ok3gc/demo-1.mp4?rlkey=94wcqyrr4y7sekz98hdq5iwcr&st=ypezydkh&dl=0)
+>
+> Start here for a quick walkthrough of the super admin flow: setup, login,
+> personality configuration, training cards, Presence generation, and user
+> testing.
+
 ## Super Admin Workflow
 
 Follow these steps to log in as a super admin, configure a personality, train it,
